@@ -1,6 +1,7 @@
 ---
 import Layout from '~/layouts/PageLayout.astro';
 import LocalBusinessSchema from '~/components/schema/LocalBusinessSchema.astro';
+import WebSiteSchema from '~/components/schema/WebSiteSchema.astro';
 import Hero2 from '~/components/widgets/Hero2.astro';
 import Steps from '~/components/widgets/Steps.astro';
 import Stats from '~/components/widgets/Stats.astro';
@@ -58,7 +59,7 @@ const services = [
 const metadata = {
   title: 'Creating Futures — CV Writing & Interview Coaching, Ireland',
   description:
-    'Recruitment services for individuals and organisations. Professional CV writing, LinkedIn optimisation, cover letters and interview coaching from a career coach with 25 years of experience.',
+    'Professional CV writing, LinkedIn optimisation, cover letters and interview coaching from a career coach with 25 years of recruitment experience in Ireland.',
   ignoreTitleTemplate: true,
 };
 ---
@@ -66,6 +67,7 @@ const metadata = {
 <Layout metadata={metadata}>
   <Fragment slot="head">
     <LocalBusinessSchema />
+    <WebSiteSchema />
   </Fragment>
 
   <Hero2

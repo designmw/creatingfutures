@@ -77,7 +77,10 @@ export default ({ config: _themeConfig = 'src/config.yaml' } = {}): AstroIntegra
         buildLogger.info('Updating `robots.txt` with `sitemap-index.xml` ...');
 
         try {
-          const outDir = cfg.outDir;
+          // With the Cloudflare adapter, static assets land in `<outDir>/client/`,
+          // not `<outDir>` — resolve whichever of the two actually holds the sitemap.
+          const clientDir = new URL('client/', cfg.outDir);
+          const outDir = fs.existsSync(new URL('sitemap-index.xml', clientDir)) ? clientDir : cfg.outDir;
           const publicDir = cfg.publicDir;
           const sitemapName = 'sitemap-index.xml';
           const sitemapFile = new URL(sitemapName, outDir);

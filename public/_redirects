@@ -1,0 +1,20 @@
+# 301s from the old WordPress site (creatingfutures.ie, Yoast page-sitemap.xml,
+# crawled 2026-07-28) to the new Astro routes. Old URLs used trailing slashes;
+# same-path pages (/pricing/, /contact/, /schools/, /organisations/) need no
+# rule — Cloudflare's auto-trailing-slash handling already 301s them.
+/about-me /about 301
+/about-me/ /about 301
+/coaching-for-individuals /services 301
+/coaching-for-individuals/ /services 301
+/privacy-policy /privacy 301
+/privacy-policy/ /privacy 301
+/professional-cv-writing /services/professional-cv-writing 301
+/professional-cv-writing/ /services/professional-cv-writing 301
+/interview-coaching /services/interview-coaching 301
+/interview-coaching/ /services/interview-coaching 301
+/application-form-review /services/application-form-review 301
+/application-form-review/ /services/application-form-review 301
+/linkedin-rewrite-and-optimisation /services/linkedin-rewrite-and-optimisation 301
+/linkedin-rewrite-and-optimisation/ /services/linkedin-rewrite-and-optimisation 301
+/targeted-cover-letters /services/targeted-cover-letters 301
+/targeted-cover-letters/ /services/targeted-cover-letters 301

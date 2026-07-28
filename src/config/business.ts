@@ -40,6 +40,8 @@ export interface BusinessConfig {
   openingHours?: string[];
   /** e.g. "€€" */
   priceRange?: string;
+  /** Geographic areas served, e.g. ["Ireland"] or ["Co. Kerry", "Co. Cork"] */
+  areaServed?: string[];
   /** Social profile URLs for sameAs */
   sameAs?: string[];
   /**
@@ -69,9 +71,13 @@ export const business: BusinessConfig = {
     postalCode: '',
     country: 'IE',
   },
-  image: 'https://creatingfutures.ie/wp-content/uploads/2023/07/Creating-Futures-New-Logo.png',
+  // Served from public/images/ so the URL survives the move off WordPress
+  // (the old /wp-content/... path dies when the new site goes live).
+  image: 'https://creatingfutures.ie/images/creating-futures-logo.png',
   description:
     'Career coaching and recruitment services in Ireland — professional CV writing, LinkedIn optimisation, interview coaching and recruitment support for individuals and organisations.',
   priceRange: '€€',
+  // Sessions run online — copy on the site says "job seekers across Ireland".
+  areaServed: ['Ireland'],
   sameAs: ['https://www.linkedin.com/in/carolinekennedycareers/'],
 };

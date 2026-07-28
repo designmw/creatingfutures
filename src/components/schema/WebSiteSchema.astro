@@ -1,0 +1,30 @@
+---
+/**
+ * WebSite JSON-LD — include once, on the homepage. Names the site for Google
+ * (helps the sitelinks/site-name display). No SearchAction: the site has no
+ * internal search, and a sitelinks searchbox without one is invalid.
+ */
+import { SITE } from 'astrowind:config';
+import { business } from '~/config/business';
+
+export interface Props {
+  name?: string;
+  url?: string;
+}
+
+const { name = SITE?.name ?? business.name, url = SITE?.site ?? business.url } = Astro.props;
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name,
+  url,
+  publisher: {
+    '@type': business.type,
+    name: business.name,
+    url: business.url,
+  },
+};
+---
+
+<script type="application/ld+json" set:html={JSON.stringify(schema)} />

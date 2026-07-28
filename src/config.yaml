@@ -23,10 +23,10 @@ metadata:
   title:
     default: 'Creating Futures'
     template: '%s — Creating Futures'
-  description: 'Career coaching and recruitment services in Ireland — professional CV writing, LinkedIn optimisation, interview coaching and recruitment support for individuals and organisations.'
+  description: 'Career coaching and recruitment services in Ireland — professional CV writing, LinkedIn optimisation, interview coaching and recruitment support.'
   robots:
-    index: false # CHANGE TO true BEFORE GO-LIVE
-    follow: false # CHANGE TO true BEFORE GO-LIVE
+    index: true
+    follow: true
   openGraph:
     site_name: 'Creating Futures'
     images:
@@ -43,32 +43,35 @@ i18n:
 
 apps:
   blog:
-    isEnabled: true
+    # Disabled for launch: there are no posts yet, so an enabled blog ships an
+    # empty, orphaned /blog page (with template boilerplate copy) and an empty
+    # RSS feed into the sitemap. Re-enable when the first real post exists.
+    isEnabled: false
     postsPerPage: 6
 
     post:
       isEnabled: true
       permalink: '/%slug%' # Variables: %slug%, %year%, %month%, %day%, %hour%, %minute%, %second%, %category%
       robots:
-        index: false # CHANGE TO true BEFORE GO-LIVE
+        index: true
 
     list:
       isEnabled: true
       pathname: 'blog'
       robots:
-        index: false # CHANGE TO true BEFORE GO-LIVE
+        index: true
 
     category:
       isEnabled: true
       pathname: 'category'
       robots:
-        index: false # CHANGE TO true BEFORE GO-LIVE
+        index: true
 
     tag:
       isEnabled: true
       pathname: 'tag'
       robots:
-        index: false
+        index: true
 
     isRelatedPostsEnabled: true
     relatedPostsCount: 4

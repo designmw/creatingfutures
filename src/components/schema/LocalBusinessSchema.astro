@@ -31,22 +31,26 @@ const {
   image = business.image,
 } = Astro.props;
 
+// Omit empty NAP fields rather than emitting "" — some businesses publish no
+// phone number or street address, and empty strings are invalid schema values.
 const schema = {
   '@context': 'https://schema.org',
   '@type': type,
   name,
   url,
-  telephone,
+  ...(telephone ? { telephone } : {}),
+  ...(business.email ? { email: business.email } : {}),
   image,
   address: {
     '@type': 'PostalAddress',
-    streetAddress: street,
+    ...(street ? { streetAddress: street } : {}),
     addressLocality: locality,
     addressRegion: region,
-    postalCode,
+    ...(postalCode ? { postalCode } : {}),
     addressCountry: country,
   },
   ...(business.description ? { description: business.description } : {}),
+  ...(business.areaServed?.length ? { areaServed: business.areaServed } : {}),
   ...(business.openingHours?.length ? { openingHours: business.openingHours } : {}),
   ...(business.priceRange ? { priceRange: business.priceRange } : {}),
   ...(business.sameAs?.length ? { sameAs: business.sameAs } : {}),
