@@ -79,7 +79,7 @@ apps:
 analytics:
   vendors:
     googleAnalytics:
-      id: null # set to the GA4 Measurement ID, e.g. "G-XXXXXXXXXX", to enable
+      id: 'G-ZLME1VT6CC' # GA4 Measurement ID
       # Google Analytics loads under Consent Mode v2: analytics/ads storage is
       # DENIED until the visitor accepts via the cookie banner. Setting an `id`
       # above is what makes the cookie banner appear.

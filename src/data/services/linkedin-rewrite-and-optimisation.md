@@ -8,6 +8,9 @@ features:
   - Section-by-section rewrite aligned to your career goals
   - Built around your professional brand and achievements
   - Guidance on strengthening your profile visually
+metadata:
+  title: LinkedIn Profile Writing Service Ireland
+  description: LinkedIn profile writing and optimisation for the Irish job market — a keyword-optimised, section-by-section rewrite that gets recruiters contacting you.
 ---
 
 ## Are recruiters contacting you about the right roles?
@@ -23,5 +26,13 @@ Working with me, you'll get a professional, polished, search-optimised and exper
 1. Send me your most recent CV and details of the roles you'd like to be contacted about.
 2. We meet online to discuss your experience, achievements and career goals.
 3. I review and strengthen your profile section by section, aligning it with your professional brand.
+
+## One story across CV and LinkedIn
+
+Recruiters who like your profile will ask for your CV — and recruiters who like your CV will check your profile. The two should tell one consistent, achievement-led story. That's why a LinkedIn rewrite works best alongside a [professional CV rewrite](/services/professional-cv-writing), with both documents targeted at the same roles.
+
+## What does a LinkedIn rewrite cost?
+
+A full rewrite and optimisation is **€130 at graduate level**, **€150 for experienced professionals** and **€250 for senior professionals**. The CV & LinkedIn bundle offers the best value — see the [full price list](/pricing).
 
 Want recruiters to find you? Let's make your profile work for you.

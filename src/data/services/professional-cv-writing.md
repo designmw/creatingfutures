@@ -8,6 +8,9 @@ features:
   - Written by a qualified recruiter and career coach
   - Draft review call plus edits — typically 5–7 days
   - Final CV delivered in Word and PDF formats
+metadata:
+  title: CV Writing Service Ireland
+  description: Professional CV writing service in Ireland from a qualified recruiter with 25 years' experience. Achievement-led CVs in 5–7 days, from €170. Get noticed.
 ---
 
 ## Is your CV getting you interviews?
@@ -29,5 +32,15 @@ Only one person will get the job you're after — and you need an edge to be tha
 4. We review the draft together on a follow-up call.
 5. You receive your edits — the whole process typically takes 5–7 days.
 6. You get final Word and PDF versions, so you can keep it updated yourself.
+
+## The right CV for every career stage
+
+Whether you're a senior professional preparing for a step up, a career changer who needs transferable achievements brought to the front, or a graduate writing your first professional CV, the approach is the same: a clear, achievement-led document written for the role you actually want — not a template filled in with duties.
+
+## How much does professional CV writing cost in Ireland?
+
+Prices are fixed by experience level: a full CV rewrite is **€170 at graduate level**, **€230 for experienced professionals** and **€300 for senior professionals**. Bundles that add a [targeted cover letter](/services/targeted-cover-letters) or a [LinkedIn rewrite](/services/linkedin-rewrite-and-optimisation) offer the best value — see the [full price list](/pricing).
+
+Once your new CV starts winning interviews, [interview coaching](/services/interview-coaching) will help you convert them into offers.
 
 Ready to get your CV noticed in a crowded inbox? Let's get started.
