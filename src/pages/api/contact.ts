@@ -40,10 +40,40 @@ async function verifyTurnstile(token: string, remoteIp: string | null): Promise<
   }
 }
 
+/**
+ * Per-IP rate limit (Cloudflare rate-limiting binding, see wrangler.jsonc).
+ * Every submission costs two Brevo sends, so an unmetered endpoint is both a
+ * billing risk and — because the acknowledgement goes to an address the caller
+ * chose — a way to push mail at a third party. No-op if the binding is absent
+ * (local `astro dev`), so the form still works in development.
+ */
+async function withinRateLimit(request: Request): Promise<boolean> {
+  const limiter = (cfEnv as Record<string, unknown>).CONTACT_RATE_LIMIT as
+    | { limit: (opts: { key: string }) => Promise<{ success: boolean }> }
+    | undefined;
+  if (!limiter?.limit) return true;
+
+  const key = request.headers.get('cf-connecting-ip') ?? 'unknown';
+  try {
+    const { success } = await limiter.limit({ key });
+    return success;
+  } catch (err) {
+    console.error('Rate limiter error (allowing request):', err);
+    return true;
+  }
+}
+
 export const POST: APIRoute = async ({ request }) => {
   const contentType = request.headers.get('content-type') ?? '';
   if (!contentType.includes('application/json')) {
     return new Response(JSON.stringify({ error: 'Invalid request' }), { status: 400 });
+  }
+
+  if (!(await withinRateLimit(request))) {
+    return new Response(JSON.stringify({ error: 'Too many messages from this address. Please try again shortly.' }), {
+      status: 429,
+      headers: { 'Retry-After': '60' },
+    });
   }
 
   let body: Record<string, unknown>;
@@ -70,6 +100,9 @@ export const POST: APIRoute = async ({ request }) => {
   const phone = String(body.phone ?? '').trim();
   const message = String(body.message ?? '').trim();
 
+  if (phone.length > 50) {
+    return new Response(JSON.stringify({ error: 'Please enter a valid phone number.' }), { status: 400 });
+  }
   if (!name || name.length > 200) {
     return new Response(JSON.stringify({ error: 'Please enter your name.' }), { status: 400 });
   }
@@ -130,6 +163,13 @@ export const POST: APIRoute = async ({ request }) => {
     }
 
     // Auto-reply to the customer (best-effort — never fails the request).
+    //
+    // The recipient is an address the CALLER supplied and we cannot verify, so
+    // this message must never carry caller-authored content: quoting the
+    // submitted message back would turn the form into a way to send arbitrary
+    // text to any inbox, signed by our verified sender. Fixed wording only, and
+    // the greeting name is truncated so it can't smuggle a sentence.
+    const greetingName = name.slice(0, 60);
     try {
       await fetch('https://api.brevo.com/v3/smtp/email', {
         method: 'POST',
@@ -139,10 +179,9 @@ export const POST: APIRoute = async ({ request }) => {
           to: [{ email, name }],
           subject: `Thanks for contacting ${business.name}`,
           htmlContent: `
-            <p>Hi ${escapeHtml(name)},</p>
+            <p>Hi ${escapeHtml(greetingName)},</p>
             <p>Thanks for getting in touch with ${escapeHtml(business.name)} — we've received your message and will get back to you as soon as we can.</p>
-            <p>For reference, here's what you sent:</p>
-            <blockquote>${escapeHtml(message).replace(/\n/g, '<br>')}</blockquote>
+            <p>If you did not contact us, you can safely ignore this email.</p>
             <p>Kind regards,<br>${escapeHtml(business.name)}</p>
           `,
         }),
