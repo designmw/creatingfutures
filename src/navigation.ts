@@ -1,7 +1,7 @@
 import { getPermalink } from './utils/permalinks';
 import { business } from './config/business';
 
-// Contact hrefs derived from the single source of truth in config/business.ts —
+// Contact hrefs derived from the single source of truth in config/business.ts -
 // they update automatically once the client's real details are filled in.
 // Creating Futures is email-first: no public phone number, so phone/WhatsApp
 // entries are only included when a telephone is set.
@@ -44,7 +44,7 @@ export const headerData = {
   actions: [{ variant: 'primary' as const, text: 'Make an inquiry', href: getPermalink('/contact') }],
 };
 
-// Default footer structure — the standing standard for every client build:
+// Default footer structure - the standing standard for every client build:
 // brand column (logo + description + legal links), an icon-led "Explore"
 // column, a "Get in touch" column fed by config/business.ts, then a bottom
 // bar with the footnote left and social icons right.

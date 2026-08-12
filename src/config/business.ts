@@ -1,5 +1,5 @@
 /**
- * Per-client business details — edit this file for every new client project.
+ * Per-client business details - edit this file for every new client project.
  * These values feed LocalBusinessSchema (home + contact) and can be pulled
  * into copy elsewhere via import.
  *
@@ -20,7 +20,7 @@
 export interface BusinessConfig {
   name: string;
   legalName?: string;
-  /** schema.org @type — see list above */
+  /** schema.org @type - see list above */
   type: string;
   url: string;
   telephone: string;
@@ -61,7 +61,7 @@ export const business: BusinessConfig = {
   legalName: 'Creating Futures',
   type: 'ProfessionalService',
   url: 'https://creatingfutures.ie',
-  // Creating Futures publishes no phone number or street address — email only.
+  // Creating Futures publishes no phone number or street address - email only.
   telephone: '',
   email: 'Caroline@creatingfutures.ie',
   address: {
@@ -75,9 +75,9 @@ export const business: BusinessConfig = {
   // (the old /wp-content/... path dies when the new site goes live).
   image: 'https://creatingfutures.ie/images/creating-futures-logo.png',
   description:
-    'Career coaching and recruitment services in Ireland — professional CV writing, LinkedIn optimisation, interview coaching and recruitment support for individuals and organisations.',
+    'Career coaching and recruitment services in Ireland - professional CV writing, LinkedIn optimisation, interview coaching and recruitment support for individuals and organisations.',
   priceRange: '€€',
-  // Sessions run online — copy on the site says "job seekers across Ireland".
+  // Sessions run online - copy on the site says "job seekers across Ireland".
   areaServed: ['Ireland'],
   sameAs: ['https://www.linkedin.com/in/carolinekennedycareers/'],
 };

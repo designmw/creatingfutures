@@ -8,7 +8,7 @@ import { getPermalink } from '~/utils/permalinks';
 const metadata = {
   title: 'CV Writing & Interview Coaching Prices',
   description:
-    'Clear, fixed pricing in Ireland for CV writing, LinkedIn optimisation, cover letters, interview coaching and application form reviews — every career stage.',
+    'Clear, fixed pricing in Ireland for CV writing, LinkedIn optimisation, cover letters, interview coaching and application form reviews - every career stage.',
 };
 
 // Full price list from the live site, grouped by experience level.
@@ -29,7 +29,7 @@ const tiers = [
   },
   {
     name: 'Experienced Professional',
-    note: "2–10 years' experience",
+    note: "2-10 years' experience",
     icon: 'tabler:trending-up',
     items: [
       { label: 'CV rewrite', price: '€230' },
@@ -43,7 +43,7 @@ const tiers = [
   },
   {
     name: 'Graduate',
-    note: "0–2 years' experience",
+    note: "0-2 years' experience",
     icon: 'tabler:school',
     items: [
       { label: 'CV rewrite', price: '€170' },
@@ -69,7 +69,7 @@ const schoolTier = {
 ---
 
 <Layout metadata={metadata}>
-  {/* Black title band — alternates with the page background down the page. */}
+  {/* Black title band - alternates with the page background down the page. */}
   <section class="bg-black">
     <div class="px-4 pt-12 pb-14 sm:px-6 mx-auto lg:px-8 max-w-6xl">
       <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Pricing' }]} />
@@ -77,7 +77,7 @@ const schoolTier = {
       <div class="mt-6 max-w-3xl">
         <h1 class="font-bold font-heading text-4xl md:text-5xl tracking-tight">Pricing</h1>
         <p class="mt-4 text-xl text-muted">
-          Clear, fixed prices based on your experience level — no surprises. Every service is delivered one-to-one and
+          Clear, fixed prices based on your experience level - no surprises. Every service is delivered one-to-one and
           tailored to the role you're targeting.
         </p>
       </div>
@@ -139,7 +139,7 @@ const schoolTier = {
   <CallToAction
     isDark
     title="Not sure which option fits?"
-    subtitle="Send me a note about where you are in your career and the role you're after — I'll recommend the right package."
+    subtitle="Send me a note about where you are in your career and the role you're after - I'll recommend the right package."
     actions={[{ variant: 'primary', text: 'Make an inquiry', href: getPermalink('/contact') }]}
   />
 </Layout>

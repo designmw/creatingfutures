@@ -8,7 +8,7 @@ import { getPermalink } from '~/utils/permalinks';
 const metadata = {
   title: 'Career Coaching & CV Services, Ireland',
   description:
-    'One-to-one career services for job seekers in Ireland — CV writing, LinkedIn rewrites, cover letters, interview coaching and application form reviews.',
+    'One-to-one career services for job seekers in Ireland - CV writing, LinkedIn rewrites, cover letters, interview coaching and application form reviews.',
 };
 
 // Cards are generated from the `service` content collection (src/data/services/).
@@ -18,14 +18,14 @@ const services = (await getCollection('service', ({ data }) => !data.draft)).sor
 ---
 
 <Layout metadata={metadata}>
-  {/* Black title band — alternates with the page background down the page. */}
+  {/* Black title band - alternates with the page background down the page. */}
   <section class="bg-black">
     <div class="px-4 pt-12 pb-14 sm:px-6 mx-auto lg:px-8 max-w-6xl">
       <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Individuals' }]} />
       <div class="mt-6 max-w-3xl">
         <h1 class="font-bold font-heading text-4xl md:text-5xl tracking-tight">Coaching for individuals</h1>
         <p class="mt-4 text-xl text-muted">
-          One-to-one support at every stage of your job search — pick a service to learn more.
+          One-to-one support at every stage of your job search - pick a service to learn more.
         </p>
       </div>
     </div>

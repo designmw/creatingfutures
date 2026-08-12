@@ -5,7 +5,7 @@ import { env as cfEnv } from 'cloudflare:workers';
 import { business } from '~/config/business';
 
 // Cloudflare Workers runtime env: vars and secrets set in the Cloudflare
-// dashboard or via `wrangler secret put` — rotatable without a rebuild.
+// dashboard or via `wrangler secret put` - rotatable without a rebuild.
 const runtimeEnv = cfEnv as Record<string, string | undefined>;
 
 function escapeHtml(str: string): string {
@@ -21,7 +21,7 @@ function escapeHtml(str: string): string {
 // when TURNSTILE_SECRET_KEY is configured, so the form still works without it.
 async function verifyTurnstile(token: string, remoteIp: string | null): Promise<boolean> {
   const secret = runtimeEnv.TURNSTILE_SECRET_KEY ?? import.meta.env.TURNSTILE_SECRET_KEY;
-  if (!secret) return true; // Turnstile not configured — skip the check
+  if (!secret) return true; // Turnstile not configured - skip the check
   if (!token) return false;
 
   try {
@@ -43,8 +43,8 @@ async function verifyTurnstile(token: string, remoteIp: string | null): Promise<
 /**
  * Per-IP rate limit (Cloudflare rate-limiting binding, see wrangler.jsonc).
  * Every submission costs two Brevo sends, so an unmetered endpoint is both a
- * billing risk and — because the acknowledgement goes to an address the caller
- * chose — a way to push mail at a third party. No-op if the binding is absent
+ * billing risk and - because the acknowledgement goes to an address the caller
+ * chose - a way to push mail at a third party. No-op if the binding is absent
  * (local `astro dev`), so the form still works in development.
  */
 async function withinRateLimit(request: Request): Promise<boolean> {
@@ -162,7 +162,7 @@ export const POST: APIRoute = async ({ request }) => {
       return new Response(JSON.stringify({ error: 'Failed to send. Please try again.' }), { status: 502 });
     }
 
-    // Auto-reply to the customer (best-effort — never fails the request).
+    // Auto-reply to the customer (best-effort - never fails the request).
     //
     // The recipient is an address the CALLER supplied and we cannot verify, so
     // this message must never carry caller-authored content: quoting the
@@ -180,7 +180,7 @@ export const POST: APIRoute = async ({ request }) => {
           subject: `Thanks for contacting ${business.name}`,
           htmlContent: `
             <p>Hi ${escapeHtml(greetingName)},</p>
-            <p>Thanks for getting in touch with ${escapeHtml(business.name)} — we've received your message and will get back to you as soon as we can.</p>
+            <p>Thanks for getting in touch with ${escapeHtml(business.name)} - we've received your message and will get back to you as soon as we can.</p>
             <p>If you did not contact us, you can safely ignore this email.</p>
             <p>Kind regards,<br>${escapeHtml(business.name)}</p>
           `,

@@ -9,7 +9,7 @@
 @theme {
   /* This site is dark-only and the client wants no navy/blue-grey tones.
      Tailwind's slate and gray scales are blue-tinted, so remap both to the
-     pure-grey neutral values — every dark slate/gray background and border
+     pure-grey neutral values - every dark slate/gray background and border
      in the shared widgets then renders as true grey. */
   --color-slate-50: #fafafa;
   --color-slate-100: #f5f5f5;
@@ -40,7 +40,7 @@
   --color-default: var(--aw-color-text-default);
   --color-muted: var(--aw-color-text-muted);
 
-  /* var() must sit outside quotes — quoted, it's a literal (unknown) family name
+  /* var() must sit outside quotes - quoted, it's a literal (unknown) family name
      and the browser silently falls through to the system font. */
   --font-sans:
     var(--aw-font-sans, ui-sans-serif), ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
@@ -87,7 +87,7 @@
 }
 
 @utility btn-primary {
-  /* Dark text on the gold brand colour — white on gold fails contrast */
+  /* Dark text on the gold brand colour - white on gold fails contrast */
   @apply btn font-semibold bg-primary text-gray-900 border-primary hover:bg-secondary hover:border-secondary hover:text-gray-900 dark:text-gray-900 dark:bg-primary dark:border-primary dark:hover:border-secondary dark:hover:bg-secondary;
 }
 

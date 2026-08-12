@@ -1,6 +1,6 @@
 # ─────────────────────────────────────────────────────────────────────────────
 # This file holds site/SEO settings. The client's IDENTITY (name, contact,
-# address, schema type) lives in src/config/business.ts — the single source of
+# address, schema type) lives in src/config/business.ts - the single source of
 # truth that feeds schema, the footer, and the contact form.
 #
 # Easiest way to fill both in: run `npm run setup` (one questionnaire writes
@@ -22,8 +22,8 @@ site:
 metadata:
   title:
     default: 'Creating Futures'
-    template: '%s — Creating Futures'
-  description: 'Career coaching and recruitment services in Ireland — professional CV writing, LinkedIn optimisation, interview coaching and recruitment support.'
+    template: '%s - Creating Futures'
+  description: 'Career coaching and recruitment services in Ireland - professional CV writing, LinkedIn optimisation, interview coaching and recruitment support.'
   robots:
     index: true
     follow: true

@@ -6,7 +6,7 @@ layout: '~/layouts/MarkdownLayout.astro'
 
 _Last updated: 28 July 2026_
 
-These terms apply to services provided by Creating Futures ("we", "us") — career coaching, CV and cover letter writing, LinkedIn profile optimisation, interview coaching, application form reviews, workshops for schools, and recruitment support for organisations. By engaging our services you agree to these terms.
+These terms apply to services provided by Creating Futures ("we", "us") - career coaching, CV and cover letter writing, LinkedIn profile optimisation, interview coaching, application form reviews, workshops for schools, and recruitment support for organisations. By engaging our services you agree to these terms.
 
 If anything here is unclear, contact us at [Caroline@creatingfutures.ie](mailto:Caroline@creatingfutures.ie) before booking.
 
@@ -20,7 +20,7 @@ Our work depends on the information you give us. You agree to provide accurate, 
 
 ## Delivery and revisions
 
-Written work (CVs, cover letters, LinkedIn profiles, application form reviews) is delivered as a draft for your review, followed by a review discussion and reasonable amendments, and then final versions for you to keep. Requests for amendments should be made within 14 days of receiving a draft. Substantial new work beyond the agreed scope — for example, targeting an entirely different role after the draft has been produced — may be quoted as a new engagement.
+Written work (CVs, cover letters, LinkedIn profiles, application form reviews) is delivered as a draft for your review, followed by a review discussion and reasonable amendments, and then final versions for you to keep. Requests for amendments should be made within 14 days of receiving a draft. Substantial new work beyond the agreed scope - for example, targeting an entirely different role after the draft has been produced - may be quoted as a new engagement.
 
 Coaching sessions are delivered online at the scheduled time. Timelines for delivery are set out when you book and depend on you providing the material we ask for.
 
@@ -32,11 +32,11 @@ If you need to cancel or reschedule a coaching session or consultation, please g
 
 ## No guarantee of outcomes
 
-We bring 25 years of recruitment and career-coaching experience to every engagement, and our work is designed to give you the strongest possible application. However, hiring decisions rest with employers — we cannot and do not guarantee interviews, job offers or any particular outcome.
+We bring 25 years of recruitment and career-coaching experience to every engagement, and our work is designed to give you the strongest possible application. However, hiring decisions rest with employers - we cannot and do not guarantee interviews, job offers or any particular outcome.
 
 ## Your documents and ownership
 
-Final documents we deliver are yours to use for your own job applications and career. We retain the right to use our own templates, structures and methods for other clients. We will never share your documents or personal information with anyone else — see our [Privacy Policy](/privacy).
+Final documents we deliver are yours to use for your own job applications and career. We retain the right to use our own templates, structures and methods for other clients. We will never share your documents or personal information with anyone else - see our [Privacy Policy](/privacy).
 
 ## Liability
 

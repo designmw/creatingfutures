@@ -6,7 +6,7 @@ import type { Testimonials as Props } from '~/types';
 // Drop-in Testimonials that loads from the `testimonial` content collection
 // (src/data/testimonials/). Takes the same props as <Testimonials> except
 // `testimonials`, which it fills itself. For ⭐ stars in Google, set a real
-// business.aggregateRating (see business.ts) — see the note in CLAUDE.md.
+// business.aggregateRating (see business.ts) - see the note in CLAUDE.md.
 const props = Astro.props as Props;
 
 const entries = (await getCollection('testimonial', ({ data }) => !data.draft)).sort(

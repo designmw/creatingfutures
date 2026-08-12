@@ -1,4 +1,4 @@
-# Cloudflare Pages headers — https://developers.cloudflare.com/pages/configuration/headers/
+# Cloudflare Pages headers - https://developers.cloudflare.com/pages/configuration/headers/
 # Security + cache headers applied at the edge (canonical source since the Vercel migration).
 
 /*

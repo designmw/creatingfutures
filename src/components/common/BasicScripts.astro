@@ -3,7 +3,7 @@ import { UI } from 'astrowind:config';
 ---
 
 <script is:inline define:vars={{ defaultTheme: UI.theme }}>
-  // Wrapped in an IIFE so the run-once guard below can `return` early —
+  // Wrapped in an IIFE so the run-once guard below can `return` early -
   // Astro 7's compiler rejects a bare top-level `return` in inline scripts.
   (function () {
     if (window.basic_script) {

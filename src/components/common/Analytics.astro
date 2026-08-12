@@ -2,17 +2,17 @@
 import { ANALYTICS } from 'astrowind:config';
 
 // Google Analytics 4 with Consent Mode v2. Analytics/ads storage default to
-// DENIED — GA loads but sets no cookies and sends only cookieless pings until
+// DENIED - GA loads but sets no cookies and sends only cookieless pings until
 // the visitor accepts via the cookie banner (see CookieConsent.astro), which
 // calls gtag('consent', 'update', ...). A returning visitor who previously
 // accepted is granted immediately from their stored choice.
 //
 // The JS is injected via set:html (rather than written as raw <script>
 // children) so its braces aren't parsed as JSX expressions when nested in the
-// conditional below — see the note in CookieConsent.astro.
+// conditional below - see the note in CookieConsent.astro.
 const id = ANALYTICS?.vendors?.googleAnalytics?.id ? String(ANALYTICS.vendors.googleAnalytics.id) : '';
 
-// 1. Consent defaults + gtag stub — must run before the GA library loads.
+// 1. Consent defaults + gtag stub - must run before the GA library loads.
 const consentDefaultScript = `
   window.dataLayer = window.dataLayer || [];
   function gtag(){ dataLayer.push(arguments); }

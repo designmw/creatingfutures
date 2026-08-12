@@ -1,11 +1,11 @@
 # www -> apex is handled by a zone-level Redirect Rule in the Cloudflare
-# dashboard (Rules > Redirect Rules) — _redirects here only accepts relative
+# dashboard (Rules > Redirect Rules) - _redirects here only accepts relative
 # URLs, and static assets are served before the Worker middleware runs.
 
 # 301s from the old WordPress site (creatingfutures.ie, Yoast page-sitemap.xml,
 # crawled 2026-07-28) to the new Astro routes. Old URLs used trailing slashes;
 # same-path pages (/pricing/, /contact/, /schools/, /organisations/) need no
-# rule — Cloudflare's auto-trailing-slash handling already 301s them.
+# rule - Cloudflare's auto-trailing-slash handling already 301s them.
 /about-me /about 301
 /about-me/ /about 301
 /coaching-for-individuals /services 301

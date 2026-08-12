@@ -3,7 +3,7 @@ import { business } from '~/config/business';
 
 // "Open now / Closed" badge + a formatted hours list, from business.openingHours
 // (schema.org format, e.g. "Mo-Fr 09:00-17:00"). Open/closed is computed in the
-// browser from the visitor's local time — fine for a local business whose
+// browser from the visitor's local time - fine for a local business whose
 // customers share its timezone.
 const specs = business.openingHours ?? [];
 
@@ -26,11 +26,11 @@ const rows = specs.map((spec) => {
         ? tok
             .split('-')
             .map((d) => dayNames[d] ?? d)
-            .join('–')
+            .join('-')
         : (dayNames[tok] ?? tok)
     )
     .join(', ');
-  return { days: label, time: time.replace('-', '–') };
+  return { days: label, time };
 });
 
 const script = `

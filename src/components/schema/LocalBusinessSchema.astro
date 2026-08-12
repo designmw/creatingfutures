@@ -31,7 +31,7 @@ const {
   image = business.image,
 } = Astro.props;
 
-// Omit empty NAP fields rather than emitting "" — some businesses publish no
+// Omit empty NAP fields rather than emitting "" - some businesses publish no
 // phone number or street address, and empty strings are invalid schema values.
 const schema = {
   '@context': 'https://schema.org',

@@ -18,7 +18,7 @@ declare module 'cloudflare:workers' {
 }
 
 // Build-time env vars (from .env). Runtime secrets on Cloudflare are read via
-// `cloudflare:workers` instead — see src/pages/api/contact.ts.
+// `cloudflare:workers` instead - see src/pages/api/contact.ts.
 interface ImportMetaEnv {
   readonly PUBLIC_TURNSTILE_SITE_KEY?: string;
   readonly TURNSTILE_SECRET_KEY?: string;

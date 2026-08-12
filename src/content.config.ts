@@ -68,7 +68,7 @@ const postCollection = defineCollection({
 
 // Data-driven service pages. Drop a Markdown file in src/data/services/ and it
 // becomes /services/<filename> with its own page, ServiceSchema, and a card on
-// the services index — no hand-built pages per service.
+// the services index - no hand-built pages per service.
 const serviceCollection = defineCollection({
   loader: glob({ pattern: ['*.md', '*.mdx'], base: 'src/data/services' }),
   schema: z.object({
@@ -97,7 +97,7 @@ const testimonialCollection = defineCollection({
     /** Role + place, e.g. "Homeowner, Tralee" */
     job: z.string().optional(),
     testimonial: z.string(),
-    /** 1–5; renders a star row when set */
+    /** 1-5; renders a star row when set */
     rating: z.number().min(1).max(5).optional(),
     image: z.string().optional(),
     order: z.number().optional(),

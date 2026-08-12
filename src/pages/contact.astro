@@ -7,7 +7,7 @@ import LocalBusinessSchema from '~/components/schema/LocalBusinessSchema.astro';
 const metadata = {
   title: 'Contact',
   description:
-    'Ask about CV writing, LinkedIn optimisation, interview coaching, recruitment support or school workshops — send Caroline a message and she will reply.',
+    'Ask about CV writing, LinkedIn optimisation, interview coaching, recruitment support or school workshops - send Caroline a message and she will reply.',
 };
 ---
 
@@ -19,7 +19,7 @@ const metadata = {
   <HeroText
     tagline="Contact"
     title="Send me a message"
-    subtitle="Tell me about the role you're after — or the support your organisation or school needs."
+    subtitle="Tell me about the role you're after - or the support your organisation or school needs."
   >
     <Fragment slot="bg">
       <div class="absolute inset-0 bg-black"></div>
@@ -31,7 +31,7 @@ const metadata = {
     title="Make an inquiry"
     button="Make an inquiry"
     classes={{ container: 'pt-8 md:pt-10 lg:pt-12' }}
-    description="Share a few details and I'll get back to you. I take on 3–4 clients a month, so early contact is best."
+    description="Share a few details and I'll get back to you. I take on 3-4 clients a month, so early contact is best."
     inputs={[
       {
         type: 'text',
@@ -73,7 +73,7 @@ const metadata = {
     if (!el) return; // Turnstile not enabled
     if (el.dataset.rendered) return; // already rendered on this DOM node
     if (!win.turnstile) {
-      window.setTimeout(renderTurnstile, 200); // api.js not ready yet — retry
+      window.setTimeout(renderTurnstile, 200); // api.js not ready yet - retry
       return;
     }
     win.turnstile.render(el, { sitekey: el.dataset.sitekey, theme: 'auto' });
@@ -123,7 +123,7 @@ const metadata = {
 
         if (res.ok && json.success) {
           form.innerHTML =
-            '<p class="py-8 text-center text-lg font-medium text-green-600 dark:text-green-400">Thank you — we\'ll be in touch soon.</p>';
+            '<p class="py-8 text-center text-lg font-medium text-green-600 dark:text-green-400">Thank you - we\'ll be in touch soon.</p>';
         } else {
           showError(form, json.error ?? 'Something went wrong. Please try again.');
           if (submitBtn) {

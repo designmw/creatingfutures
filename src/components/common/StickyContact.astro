@@ -2,7 +2,7 @@
 import { Icon } from 'astro-icon/components';
 import { business } from '~/config/business';
 
-// Mobile-only sticky Call + WhatsApp bar — the highest-converting element for
+// Mobile-only sticky Call + WhatsApp bar - the highest-converting element for
 // local/trades sites. Sourced from business.ts; hidden on lg+ (desktop has the
 // header + footer contact). Remove <StickyContact /> from Layout.astro to
 // disable it for a client that doesn't want it.
@@ -27,7 +27,7 @@ const waHref = `https://wa.me/${tel.replace(/\D/g, '')}`;
         rel="noopener noreferrer"
         class="flex flex-1 items-center justify-center gap-2 py-3.5 font-semibold text-white bg-[#25D366] hover:brightness-95 transition"
       >
-        {/* #25D366 is WhatsApp's official brand green — intentionally not a theme token */}
+        {/* #25D366 is WhatsApp's official brand green - intentionally not a theme token */}
         <Icon name="tabler:brand-whatsapp" class="w-5 h-5" />
         WhatsApp
       </a>

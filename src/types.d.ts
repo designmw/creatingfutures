@@ -142,7 +142,7 @@ export interface Testimonial {
   name?: string;
   job?: string;
   image?: string | unknown;
-  /** 1–5; renders a star row above the quote when set */
+  /** 1-5; renders a star row above the quote when set */
   rating?: number;
 }
 
