@@ -81,6 +81,7 @@ const metadata = {
   }
 
   function showError(form: HTMLFormElement, message: string) {
+    (window as unknown as { turnstile?: { reset: () => void } }).turnstile?.reset();
     const existing = form.querySelector('.form-error');
     existing?.remove();
     const el = document.createElement('p');

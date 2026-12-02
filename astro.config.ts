@@ -24,6 +24,11 @@ const hasExternalScripts = false;
 const whenExternalScripts = (items: (() => AstroIntegration) | (() => AstroIntegration)[] = []) =>
   hasExternalScripts ? (Array.isArray(items) ? items.map((item) => item()) : [items()]) : [];
 
+// Cloudflare Turnstile site key. It is public (it ships in the page HTML) and is set
+// here so every build, on any machine, renders the widget. The matching secret is
+// TURNSTILE_SECRET_KEY in Cloudflare.
+if (process.argv.includes('build')) process.env.PUBLIC_TURNSTILE_SITE_KEY ||= '0x4AAAAAAGclNVxs1F0xf3ya';
+
 export default defineConfig({
   // Deployment target: Cloudflare (Workers static assets — the successor to
   // Cloudflare Pages, with the same push-to-deploy git workflow via Workers
